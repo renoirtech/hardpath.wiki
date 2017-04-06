@@ -15,4 +15,4 @@ Obs: Ajudem na revisão das informações que os usuários postarem. Não deixar
 ---
 
 # Sumário:
-1. Caminho difícil
+1. [Caminho Difícil](https://github.com/renoirfaria/hardpath/wiki/1.-Caminho-dif%C3%ADcil-(Imagem-1))
