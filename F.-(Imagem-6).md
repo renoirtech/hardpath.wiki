@@ -1,1 +1,9 @@
 ![](https://cloud.githubusercontent.com/assets/3607625/24724642/46f245ca-1a22-11e7-9eb5-e86889709dfc.png)
+
+Introdução
+
+ Eu posso dizer que tive muita sorte em decorrer [sic] sobre este tema. Tudo começou com a tentativa de criar um livro melhor que os meus antecedentes, se bem que eu ainda não tinha nenhum livro completamente escrito. Entretanto, a excitação em escrever sobre um possível ensaio, com o único objetivo de melhorar a escrita e me fazer sentir preparado para o livro o tanto esperado. Sim, isto mesmo! este ensaio foi, como se pode dizer, um "freestytle", algo que corriqueiramente sai pensado de imediato, e começou com uma jogatina para ver se meu português estava fluindo e transcorrendo de forma direta para o leitor.
+
+ Assim que comecei a escrever, pensei em coisas diferentes do tema que eu queria, antes era apenas como forma de rascunho, mas nas primeiras linhas logo me deparei com uma ideia nova, tanto quanto uma boa possibilidade de ter sucesso dobrado, ainda não escrevi o livro que desejava, mas este já foi para mim uma amostra de um ilimitado potencial que tenho ao longo da vida.
+
+ As perguntas que escolhi neste ensaio são justamente aquelas que apercebo ofuscada [sic] nos tempos atuais. Incrível quando estudamos a história e descobrimos que os antigos ponderavam em [sic] respeito a tais questões, muito mais que os novos, e que com o avanço tecnológico e as facilidaddes de vida, o tempo parado das pessoas não as fazem [sic] agir com ímpeto para sanar tais questões, sendo que, se os seres humanos que tem sua [sic] vida facilitada e se encontram no comodismo buscassem apreender respostas para tais..."
